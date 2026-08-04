@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/51/1/deepto-tv-logo-png_seeklogo-513994.png" group-title="Bangla TV (BD)",Deepto TV
 https://byphdgllyk.gpcdn.net/hls/deeptotv/0_1/index.m3u8
-#EXTINF:-1 tvg-logo="https://carboncredits.com/wp-content/uploads/2025/09/shutterstock_2306088965-e1757112807302.jpg" group-title="FIFA 2026",Somoy TV FIFA HD
+#EXTINF:-1 tvg-logo="https://carboncredits.com/wp-content/uploads/2025/09/shutterstock_2306088965-e1757112807302.jpg" group-title="Sports TV",Somoy TV FIFA HD
 https://live.thebosstv.com:30443/dwlive/Somoy-TV/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/739539785304281088/zMwNO936_400x400.jpg" group-title="Bangla TV (BD)",Deshe Bideshe
 https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8
@@ -489,11 +489,11 @@ https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8
 https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679/ndtvindia/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/RZJmcSt6/9XM.jpg" group-title="News TV",News Max 2
 https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
-#EXTINF:-1 tvg-logo="https://carboncredits.com/wp-content/uploads/2025/09/shutterstock_2306088965-e1757112807302.jpg" group-title="FIFA 2026",Football World Cup 2026
+#EXTINF:-1 tvg-logo="https://carboncredits.com/wp-content/uploads/2025/09/shutterstock_2306088965-e1757112807302.jpg" group-title="Sports TV",Football World Cup 2026
 http://198.195.239.50:8095/tsports/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://carboncredits.com/wp-content/uploads/2025/09/shutterstock_2306088965-e1757112807302.jpg" group-title="FIFA 2026",Football World Cup 2026
+#EXTINF:-1 tvg-logo="https://carboncredits.com/wp-content/uploads/2025/09/shutterstock_2306088965-e1757112807302.jpg" group-title="Sports TV",Football World Cup 2026
 http://103.151.60.188:1111/Somoy-TV-SD-700kb/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://carboncredits.com/wp-content/uploads/2025/09/shutterstock_2306088965-e1757112807302.jpg" group-title="FIFA 2026",Football World Cup 2026
+#EXTINF:-1 tvg-logo="https://carboncredits.com/wp-content/uploads/2025/09/shutterstock_2306088965-e1757112807302.jpg" group-title="Sports TV",Football World Cup 2026
 http://198.195.239.50:8095/ptv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPCvTmUhiKDs4ehoVpFLh7xwdCNK2-N_gNFqnaOM4YRQ&s=10" group-title="Sports TV",Sharq Game TV
 https://stream.snexus.co/live/SHARQ_GAME_TV/main_stream.m3u8
@@ -887,355 +887,9 @@ https://streams.sofast.tv/ptnr-yupptv/title-BANG-BANG-TV-ENG_yupptv/v1/master/61
 https://gcinemahls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://pash.ink/storage/uploads/JungleBook_Logo.png" group-title="Cartoon Kids TV",Jungle Book
 https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/tlogo.jpg" group-title="WIFI TV Only",Tspots 1
-http://100.100.100.100:3255/TSportsHD_sf_bdix/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/tlogo.jpg" group-title="WIFI TV Only",Tspots 2
-http://100.100.100.100:3255/TSportsHD_sf_nix/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/tlogo.jpg" group-title="WIFI TV Only",Tspots 3
-http://100.100.100.100:3255/TSportsHD_rc_nix/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/tlogo.jpg" group-title="WIFI TV Only",Tspots 4
-http://100.100.100.100:3255/TSportsHD_rc_bdix/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/tlogo.jpg" group-title="WIFI TV Only",Tspots 5
-http://100.100.100.100:3255/TSportsHD_nk_nix/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/tlogo.jpg" group-title="WIFI TV Only",Tspots 6
-http://100.100.100.100:3255/TSportsHD_nk_bdix/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110000735_fimg1.jpg" group-title="WIFI TV Only",SPORTS 3
-http://100.100.100.100:3255/somy_rc_bdix/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312214748_1-7-1.jpg" group-title="WIFI TV Only",PTV 1
-http://100.100.100.100:3255/ptv_bdix/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312214748_1-7-1.jpg" group-title="WIFI TV Only",PTV 2
-http://100.100.100.100:3255/ptv_nix/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110000632_fimg1.jpg" group-title="WIFI TV Only",SPORTS 1
-http://100.100.100.100:3255/spotyfyz_nix/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110000632_fimg1.jpg" group-title="WIFI TV Only",SPORTS 2
-http://100.100.100.100:3255/spotyfyz_bdix/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260217172937_20260206202629_beIN_SSPORTS_Portada.jpg" group-title="WIFI TV Only",Bein 1 HD
-http://100.100.100.100:3255/bein1/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/tlogo.jpg" group-title="WIFI TV Only",Tspots
-http://100.100.100.100:3255/TSportsHD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/somoy-news-tv_1.jpg" group-title="WIFI TV Only",somynews
-http://100.100.100.100:3255/somyyt/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260217172937_20260206202629_beIN_SSPORTS_Portada.jpg" group-title="WIFI TV Only",Bein 1 HD
-http://100.100.100.100:3255/bein1/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/Logo_of_Cha.png" group-title="WIFI TV Only",Ch24
-http://100.100.100.100:3255/CH24/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/Jamuna%20Tv1664825738.png" group-title="WIFI TV Only",JamunaTv
-http://100.100.100.100:3255/JAMUNATV/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260109235855_unnamed_2.png" group-title="WIFI TV Only",Star Sports 2
-http://100.100.100.100:3255/StarSports2/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/f4db1c12-b10f-46e8-a09b-e0efb8820970.png" group-title="WIFI TV Only",SonyAath
-http://100.100.100.100:3255/SonyAath/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/0ab48ac0-ec84-4ca2-9601-746ff3cb809e.webp" group-title="WIFI TV Only",SonyEnt
-http://100.100.100.100:3255/SonyEntertainmentTelevisionHD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110000102_Star_Sports_Select_logo_1.png" group-title="WIFI TV Only",StarSportss1
-http://100.100.100.100:3255/StarSportss1/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312162332_images_11.png" group-title="WIFI TV Only",STAR-GOLD2-HD
-http://100.100.100.100:3255/STAR-GOLD2-HD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110002529_Star_Jalsha_logo_2023.png" group-title="WIFI TV Only",Star Jolsha
-http://100.100.100.100:3255/starjolsha/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312211539_1200x630wa.jpg" group-title="WIFI TV Only",A-SPORTS-HD
-http://100.100.100.100:3255/A-SPORTS-HD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312214748_1-7-1.jpg" group-title="WIFI TV Only",PTV
-http://100.100.100.100:3255/ptv/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312214333_Sony-Sports-Network-gears-up-for-Asia-Cup-2025-with-star-studded-expert-panel.png" group-title="WIFI TV Only",Sony Ten 1
-http://100.100.100.100:3255/SonyTenSports1/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312214523_Sony-Sports-Network-gears-up-for-Asia-Cup-2025-with-star-studded-expert-panel.png" group-title="WIFI TV Only",Sony Ten 2
-http://100.100.100.100:3255/SonyTenSports2/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312214126_Sony-Sports-Network-gears-up-for-Asia-Cup-2025-with-star-studded-expert-panel.png" group-title="WIFI TV Only",SONY-3
-http://100.100.100.100:3255/SONY-SPORTS3/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312214537_Sony-Sports-Network-gears-up-for-Asia-Cup-2025-with-star-studded-expert-panel.png" group-title="WIFI TV Only",Sony Ten 4
-http://100.100.100.100:3255/SONY-SPORTS4/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312214951_Sony-Sports-Network-gears-up-for-Asia-Cup-2025-with-star-studded-expert-panel.png" group-title="WIFI TV Only",SONY-5HD
-http://100.100.100.100:3255/SONY-SPORTS.5HD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110001307_795170c2-ec78-457e-9fa0-54a23d23361c.webp" group-title="WIFI TV Only",Sony Ten 3
-http://100.100.100.100:3255/SonyTenCricket/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/unnamed.png" group-title="WIFI TV Only",BeinSports
-http://100.100.100.100:3255/beinspots/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312162113_stargold-select-hd-2.jpg" group-title="WIFI TV Only",STAR-GOLD-SEL-HD
-http://100.100.100.100:3255/STAR-GOLD-SEL-HD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312162332_images_11.png" group-title="WIFI TV Only",STAR-GOLD2-HD
-http://100.100.100.100:3255/STAR-GOLD2-HD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110002529_Star_Jalsha_logo_2023.png" group-title="WIFI TV Only",Star Jolsha
-http://100.100.100.100:3255/starjolsha/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110001307_795170c2-ec78-457e-9fa0-54a23d23361c.webp" group-title="WIFI TV Only",TenCricket
-http://100.100.100.100:3255/SonyTenCricket/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260109235811_unnamed_2.png" group-title="WIFI TV Only",Star Sports
-http://100.100.100.100:3255/StarSports1/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110002529_Star_Jalsha_logo_2023.png" group-title="WIFI TV Only",Star Jolsha
-http://100.100.100.100:3255/starjolsha/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/d2a02d82-fde4-4769-a6d9-95c0560e2120.webp" group-title="WIFI TV Only",CartoonNetwork
-http://100.100.100.100:3255/CartoonNetwork/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110000102_Star_Sports_Select_logo_1.png" group-title="WIFI TV Only",StarSportss1
-http://100.100.100.100:3255/StarSportss1/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/0ab48ac0-ec84-4ca2-9601-746ff3cb809e.webp" group-title="WIFI TV Only",SonyEnt
-http://100.100.100.100:3255/SonyEntertainmentTelevisionHD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/startmovies.png" group-title="WIFI TV Only",STARMovies
-http://100.100.100.100:3255/Star-Movies/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/channeli.png" group-title="WIFI TV Only",Channel I
-http://100.100.100.100:3255/chnnel-i/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260109235038_images_2.png" group-title="WIFI TV Only",TAPMAD
-http://100.100.100.100:3255/tapmad_combo/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/ea3358b9-2bec-4615-a889-daa2e396c74c.webp" group-title="WIFI TV Only",Sony Ten 1
-http://100.100.100.100:3255/SonyTenSports1/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/livetv-it-default.jpg" group-title="WIFI TV Only",indiatoday
-http://100.100.100.100:3255/indiatoday/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260301095205_images.png" group-title="WIFI TV Only",Aljazeera
-http://100.100.100.100:3255/Aljazeera/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110182055_cnn-1.svg" group-title="WIFI TV Only",cnn
-http://100.100.100.100:3255/cnn/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/channels4_3434profile.jpg" group-title="WIFI TV Only",EKHONTV
-http://100.100.100.100:3255/EKHONTV/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/channeli.png" group-title="WIFI TV Only",Channel I
-http://100.100.100.100:3255/chnnel-i/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/Jamuna%20Tv1664825738.png" group-title="WIFI TV Only",JamunaTv
-http://100.100.100.100:3255/JAMUNATV/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/Logo_of_Cha.png" group-title="WIFI TV Only",Ch24
-http://100.100.100.100:3255/CH24/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/news24.png" group-title="WIFI TV Only",News24
-http://100.100.100.100:3255/NEWS24LIVE/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/somoy-news-tv_1.jpg" group-title="WIFI TV Only",somynews
-http://100.100.100.100:3255/somyyt/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/livetv-it-default.jpg" group-title="WIFI TV Only",indiatoday
-http://100.100.100.100:3255/indiatoday/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/Banglavision.png" group-title="WIFI TV Only",BanglaV
-http://100.100.100.100:3255/BanglaV/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/channels4_profile.jpg" group-title="WIFI TV Only",Ntv
-http://100.100.100.100:3255/NTVLive1/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/ssdsdsd.jpg" group-title="WIFI TV Only",DeshTV
-http://100.100.100.100:3255/DeshTV/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/atnbangla.jpg" group-title="WIFI TV Only",Atnbd
-http://100.100.100.100:3255/atnbd_nk/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/channel9.jpg" group-title="WIFI TV Only",Ch9
-http://100.100.100.100:3255/ch9_nk/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/deepto.jpg" group-title="WIFI TV Only",Deeptho
-http://100.100.100.100:3255/deeptho_nk/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/images.jpg" group-title="WIFI TV Only",Ekattor
-http://100.100.100.100:3255/ekattor_nk/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110181825_channels4_profile_5.jpg" group-title="WIFI TV Only",Independent Television
-http://100.100.100.100:3255/indopendettv/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312154253_channels4_profile_11.jpg" group-title="WIFI TV Only",DW-NEWS-HD
-http://100.100.100.100:3255/DW-NEWS-HD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312161542_channels4_profile_13.jpg" group-title="WIFI TV Only",GEO-NEWS-HD
-http://100.100.100.100:3255/GEO-NEWS-HD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/tlogo.jpg" group-title="WIFI TV Only",Tspots 1
-http://100.100.100.100:3255/TSportsHD_sf_bdix/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/tlogo.jpg" group-title="WIFI TV Only",Tspots 2
-http://100.100.100.100:3255/TSportsHD_sf_nix/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/tlogo.jpg" group-title="WIFI TV Only",Tspots 3
-http://100.100.100.100:3255/TSportsHD_rc_nix/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/tlogo.jpg" group-title="WIFI TV Only",Tspots 4
-http://100.100.100.100:3255/TSportsHD_rc_bdix/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/tlogo.jpg" group-title="WIFI TV Only",Tspots 5
-http://100.100.100.100:3255/TSportsHD_nk_nix/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/tlogo.jpg" group-title="WIFI TV Only",Tspots 6
-http://100.100.100.100:3255/TSportsHD_nk_bdix/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110000735_fimg1.jpg" group-title="WIFI TV Only",SPORTS 3
-http://100.100.100.100:3255/somy_rc_bdix/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312214748_1-7-1.jpg" group-title="WIFI TV Only",PTV 1
-http://100.100.100.100:3255/ptv_bdix/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312214748_1-7-1.jpg" group-title="WIFI TV Only",PTV 2
-http://100.100.100.100:3255/ptv_nix/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110000632_fimg1.jpg" group-title="WIFI TV Only",SPORTS 1
-http://100.100.100.100:3255/spotyfyz_nix/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110000632_fimg1.jpg" group-title="WIFI TV Only",SPORTS 2
-http://100.100.100.100:3255/spotyfyz_bdix/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260217172937_20260206202629_beIN_SSPORTS_Portada.jpg" group-title="WIFI TV Only",Bein 1 HD
-http://100.100.100.100:3255/bein1/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260109235811_unnamed_2.png" group-title="WIFI TV Only",Star Sports
-http://100.100.100.100:3255/StarSports1/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260109235855_unnamed_2.png" group-title="WIFI TV Only",Star Sports 2
-http://100.100.100.100:3255/StarSports2/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110000102_Star_Sports_Select_logo_1.png" group-title="WIFI TV Only",StarSportss1
-http://100.100.100.100:3255/StarSportss1/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110000154_Star_Sports_Select_logo_1.png" group-title="WIFI TV Only",StarSportss2
-http://100.100.100.100:3255/StarSportss2/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312211539_1200x630wa.jpg" group-title="WIFI TV Only",A-SPORTS-HD
-http://100.100.100.100:3255/A-SPORTS-HD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312214748_1-7-1.jpg" group-title="WIFI TV Only",PTV
-http://100.100.100.100:3255/ptv/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110001307_795170c2-ec78-457e-9fa0-54a23d23361c.webp" group-title="WIFI TV Only",Sony Ten 3
-http://100.100.100.100:3255/SonyTenCricket/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/unnamed.png" group-title="WIFI TV Only",BeinSports
-http://100.100.100.100:3255/beinspots/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260109235328_images_3.png" group-title="WIFI TV Only",Nagorik tv
-http://100.100.100.100:3255/nagorik_r/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312214333_Sony-Sports-Network-gears-up-for-Asia-Cup-2025-with-star-studded-expert-panel.png" group-title="WIFI TV Only",Sony Ten 1
-http://100.100.100.100:3255/SonyTenSports1/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312214523_Sony-Sports-Network-gears-up-for-Asia-Cup-2025-with-star-studded-expert-panel.png" group-title="WIFI TV Only",Sony Ten 2
-http://100.100.100.100:3255/SonyTenSports2/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312214126_Sony-Sports-Network-gears-up-for-Asia-Cup-2025-with-star-studded-expert-panel.png" group-title="WIFI TV Only",SONY-3
-http://100.100.100.100:3255/SONY-SPORTS3/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312214537_Sony-Sports-Network-gears-up-for-Asia-Cup-2025-with-star-studded-expert-panel.png" group-title="WIFI TV Only",Sony Ten 4
-http://100.100.100.100:3255/SONY-SPORTS4/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312214951_Sony-Sports-Network-gears-up-for-Asia-Cup-2025-with-star-studded-expert-panel.png" group-title="WIFI TV Only",SONY-5HD
-http://100.100.100.100:3255/SONY-SPORTS.5HD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260112184527_images_5.png" group-title="WIFI TV Only",willow 1
-http://100.100.100.100:3255/willow1/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110000600_images_4.png" group-title="WIFI TV Only",Gtv
-http://100.100.100.100:3255/gtv/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260112184702_images_6.png" group-title="WIFI TV Only",bein1
-http://100.100.100.100:3255/bein1/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/01709bcd-6d53-4710-a64f-bc49cecf1d61.webp" group-title="WIFI TV Only",EurosportHD
-http://100.100.100.100:3255/EurosportHD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260109235038_images_2.png" group-title="WIFI TV Only",TAPMAD
-http://100.100.100.100:3255/tapmad_combo/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110000435_fimg1.jpg" group-title="WIFI TV Only",F1
-http://100.100.100.100:3255/sportzfy1/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/MakkahLive.jpg" group-title="WIFI TV Only",MakkahLive
-http://100.100.100.100:3255/MakkahLive/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/unnamed(1).png" group-title="WIFI TV Only",MedinawithLive
-http://100.100.100.100:3255/MedinawithLive1MedinawithLive/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312161834_Screenshot_5.jpg" group-title="WIFI TV Only",PEACE-TV-BANGLA-HD
-http://100.100.100.100:3255/PEACE-TV-BANGLA-HD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110000632_fimg1.jpg" group-title="WIFI TV Only",Sportzfy live
-http://100.100.100.100:3255/sportzfy1/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110000735_fimg1.jpg" group-title="WIFI TV Only",Sportzfy live 2
-http://100.100.100.100:3255/sportfy-2/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/f4db1c12-b10f-46e8-a09b-e0efb8820970.png" group-title="WIFI TV Only",SonyAath
-http://100.100.100.100:3255/SonyAath/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/0ab48ac0-ec84-4ca2-9601-746ff3cb809e.webp" group-title="WIFI TV Only",SonyEnt
-http://100.100.100.100:3255/SonyEntertainmentTelevisionHD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/startmovies.png" group-title="WIFI TV Only",STARMovies
-http://100.100.100.100:3255/Star-Movies/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/sonymax.jpeg" group-title="WIFI TV Only",SonyMAX
-http://100.100.100.100:3255/SonyMAX/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/zeecenema.jpeg" group-title="WIFI TV Only",Zee Cinema
-http://100.100.100.100:3255/ZeeCinemaHD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110002332_52a62839ab691a5758d601142a12791a3e44227bd46b3cb6f81a522f25d28531.webp" group-title="WIFI TV Only",Star Gold
-http://100.100.100.100:3255/Star-Gold/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110182630_fb0243ba-39a0-4101-a78c-c197be550c6c_1.webp" group-title="WIFI TV Only",b4utv
-http://100.100.100.100:3255/b4utv/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260112181705_4818f95a-c64a-490f-b310-a49aec026d71.png" group-title="WIFI TV Only",Zee Bollywood
-http://100.100.100.100:3255/ZeeBollywood/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260112182338_794fd415-1b0a-49b5-b91b-2f62ba6cd759.png" group-title="WIFI TV Only",Zee CinemaHD
-http://100.100.100.100:3255/ZeeCinemaHD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260112182219_d0f337ab-a7e6-4eed-bc7b-7d51fdc70a0f.png" group-title="WIFI TV Only",Zee Action
-http://100.100.100.100:3255/ZeeAction/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260112182805_b0f0bfe0-f1f3-48b3-83ce-203cd44cafe2.png" group-title="WIFI TV Only",Zee Bangla Cinema
-http://100.100.100.100:3255/ZeeBanglaCinema/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260112182928_f2e6acfd-0031-4ca4-b954-c014a0c99058.png" group-title="WIFI TV Only",& Pictures HD
-http://100.100.100.100:3255/&PicturesHD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312162113_stargold-select-hd-2.jpg" group-title="WIFI TV Only",STAR-GOLD-SEL-HD
-http://100.100.100.100:3255/STAR-GOLD-SEL-HD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312162332_images_11.png" group-title="WIFI TV Only",STAR-GOLD2-HD
-http://100.100.100.100:3255/STAR-GOLD2-HD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312171433_Zee-BanglaSonar-entertainment-channel-768x432.webp" group-title="WIFI TV Only",ZEE-BANGLA-CINEMA
-http://100.100.100.100:3255/ZEE-BANGLA-CINEMA/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312171617_1920x1080listd4a78816ce2d4ea7afc7efe5e639e9cd.webp" group-title="WIFI TV Only",AND-PRIVE-HD
-http://100.100.100.100:3255/AND-PRIVE-HD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312172012_Screenshot_11.jpg" group-title="WIFI TV Only",MN-PLUS-HD
-http://100.100.100.100:3255/MN-PLUS-HD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312171745_2012-04-MOVIES-NOW.jpg" group-title="WIFI TV Only",MOVIES-NOW-HD
-http://100.100.100.100:3255/MOVIES-NOW-HD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312172052_Flix-HD-1-1200x764.jpg" group-title="WIFI TV Only",AND-FLIX-HD
-http://100.100.100.100:3255/AND-FLIX-HD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312172143_Logo_Romedy_Now.jpg" group-title="WIFI TV Only",ROMEDY-NOW
-http://100.100.100.100:3255/ROMEDY-NOW/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312172229_mnx-letter-logo-design-inspiration-for-a-unique-identity-modern-elegance-and-creative-design-watermark-your-success-with-the-striking-this-logo-vector.jpg" group-title="WIFI TV Only",MNX-HD
-http://100.100.100.100:3255/MNX-HD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312172315_star-movies-select-hd.png.png" group-title="WIFI TV Only",STAR-MOVIES-SEL-HD
-http://100.100.100.100:3255/STAR-MOVIES-SEL-HD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312172514_597202-h.webp" group-title="WIFI TV Only",JALSHA-MOVIES-HD
-http://100.100.100.100:3255/JALSHA-MOVIES-HD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312172746_Colors_Cineplex_Black.png" group-title="WIFI TV Only",COLORS-CINEPLEX-HD
-http://100.100.100.100:3255/COLORS-CINEPLEX-HD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312173020_pictures-hd-logo-png_seeklogo-457044.png" group-title="WIFI TV Only",PicturesHD
-http://100.100.100.100:3255/PicturesHD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/d2a02d82-fde4-4769-a6d9-95c0560e2120.webp" group-title="WIFI TV Only",CartoonNetwork
-http://100.100.100.100:3255/CartoonNetwork/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110185826_channels4_profile_6.jpg" group-title="WIFI TV Only",Duronto
-http://100.100.100.100:3255/Duronto/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/7e7c2afe-a663-4c09-983a-2d0fa0f1ca9a.webp" group-title="WIFI TV Only",POGO
-http://100.100.100.100:3255/POGO/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/325887a7-84ea-4cf9-a6fd-6111ddc25671.webp" group-title="WIFI TV Only",DiscoveryKids
-http://100.100.100.100:3255/DiscoveryKids/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312161249_channels4_profile_12.jpg" group-title="WIFI TV Only",SONY-YAY
-http://100.100.100.100:3255/SONY-YAY/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312162018_Screenshot_6.jpg" group-title="WIFI TV Only",SUPER-HUNGAMA
-http://100.100.100.100:3255/SUPER-HUNGAMA/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312170828_Screenshot_8.jpg" group-title="WIFI TV Only",NICK-JR
-http://100.100.100.100:3255/NICK-JR/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312170913_channels4_profile_14.jpg" group-title="WIFI TV Only",ETV-BAL-BHARAT
-http://100.100.100.100:3255/ETV-BAL-BHARAT/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312171047_Screenshot_9.jpg" group-title="WIFI TV Only",HUNGAMA
-http://100.100.100.100:3255/HUNGAMA/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312171203_c85cfb9e41175a27e904247af5ec77db_icon.png" group-title="WIFI TV Only",NICK
-http://100.100.100.100:3255/NICK/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312171320_Screenshot_10.jpg" group-title="WIFI TV Only",SONIC
-http://100.100.100.100:3255/SONIC/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110002758_6984812b-1c24-43cf-bded-3803c3f17bdd_1.png" group-title="WIFI TV Only",ZeeBangla
-http://100.100.100.100:3255/ZeeBangla/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110002529_Star_Jalsha_logo_2023.png" group-title="WIFI TV Only",Star Jolsha
-http://100.100.100.100:3255/starjolsha/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110003044_maxresdefault.jpg" group-title="WIFI TV Only",Star Plus
-http://100.100.100.100:3255/Star-Plus/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110184837_6dce1143-1045-4fec-ac4f-86d2bfb32447_1.png" group-title="WIFI TV Only",Hum tv
-http://100.100.100.100:3255/hum_tp/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110184951_188d51f6-aeef-41ed-835b-e25ff911e209.png" group-title="WIFI TV Only",HUM Sitaray
-http://100.100.100.100:3255/HUMSitaray/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110185054_30e0f372-eb3e-4cf9-be1e-b196a40c2fc7.png" group-title="WIFI TV Only",HUM Masala
-http://100.100.100.100:3255/HUMMasala/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110185431_f81d0cc9-c00e-4839-951a-b754e0e6c58f.png" group-title="WIFI TV Only",ZeeTVHD
-http://100.100.100.100:3255/ZeeTVHD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260112182507_a89a1e2e-677c-4a8a-9a66-dff5e0b921c8.png" group-title="WIFI TV Only",Zing
-http://100.100.100.100:3255/Zing/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260112182631_28335dab-169c-49b6-8d10-ef697f940307.png" group-title="WIFI TV Only",&TVHD
-http://100.100.100.100:3255/&TVHD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260304162821_channels4_profile_9.jpg" group-title="WIFI TV Only",PicturesHD
-http://100.100.100.100:3255/PicturesHD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260304164003_channels4_profile_10.jpg" group-title="WIFI TV Only",ZeeAction
-http://100.100.100.100:3255/ZeeAction/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312154539_597236-h.webp" group-title="WIFI TV Only",STAR-BHARAT-HD
-http://100.100.100.100:3255/STAR-BHARAT-HD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312161026_images_10.png" group-title="WIFI TV Only",AXN-HD
-http://100.100.100.100:3255/AXN-HD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312161912_unnamed_3.jpg" group-title="WIFI TV Only",ENTER10-BANGLA
-http://100.100.100.100:3255/ENTER10-BANGLA/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312171129_channels4_profile_15.jpg" group-title="WIFI TV Only",COLORS-BANGLA-CINEMA
-http://100.100.100.100:3255/COLORS-BANGLA-CINEMA/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312171902_zee-cafe.jpg" group-title="WIFI TV Only",ZEE-CAFE-HD
-http://100.100.100.100:3255/ZEE-CAFE-HD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312172631_serial_26-04-25_5.jpg" group-title="WIFI TV Only",SUN-BANGLA-HD
-http://100.100.100.100:3255/SUN-BANGLA-HD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110183218_0f83ee72-be0f-4861-94df-30b158d3df8d.webp" group-title="WIFI TV Only",B4U Music
-http://100.100.100.100:3255/B4UMusic/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260110190059_channels4_profile_7.jpg" group-title="WIFI TV Only",9xm
-http://100.100.100.100:3255/9xm/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312162232_Screenshot_7.jpg" group-title="WIFI TV Only",HITS-MUSIC-HD
-http://100.100.100.100:3255/HITS-MUSIC-HD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312170725_unnamed_3.png" group-title="WIFI TV Only",ZING-MUSIC
-http://100.100.100.100:3255/ZING-MUSIC/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312171532_avatars-000120257144-5fcxjn-t240x240.jpg" group-title="WIFI TV Only",ZOOM-MUSIC
-http://100.100.100.100:3255/ZOOM-MUSIC/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312173052_sangeet-bangla.jpg" group-title="WIFI TV Only",songit_bangla
-http://100.100.100.100:3255/songit_bangla/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/6594d216-aaca-4eee-b6f5-bbc6b80feb15.webp" group-title="WIFI TV Only",Discovery
-http://100.100.100.100:3255/Discovery/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/c16e8633-6b2a-401a-9cd6-ac26a4fcdedb.webp" group-title="WIFI TV Only",AnimalPlanetHD
-http://100.100.100.100:3255/AnimalPlanetHD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/0973097c-bc5c-4b28-aaca-f04d6f6cb5e2.webp" group-title="WIFI TV Only",TLCHD
-http://100.100.100.100:3255/TLCHD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312162508_brand_love-nature.png" group-title="WIFI TV Only",LOVE-NATURE-HD
-http://100.100.100.100:3255/LOVE-NATURE-HD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312162552_8f6cd51ec38e4f9ccab6a7350ba42d4ca9c429da_800.png" group-title="WIFI TV Only",BC-Earth-HD
-http://100.100.100.100:3255/BC-Earth-HD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312162628_unnamed_4.jpg" group-title="WIFI TV Only",TRAVELXP-HD
-http://100.100.100.100:3255/TRAVELXP-HD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312162710_images_12.png" group-title="WIFI TV Only",XPLOR-HD
-http://100.100.100.100:3255/XPLOR-HD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312172444_images_13.png" group-title="WIFI TV Only",NATGEO-WILD-HD
-http://100.100.100.100:3255/NATGEO-WILD-HD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312172709_channels4_profile_16.jpg" group-title="WIFI TV Only",HISTORY-TV-18-HD
-http://100.100.100.100:3255/HISTORY-TV-18-HD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312172831_bbc-earth.jpg" group-title="WIFI TV Only",SONY-BBC
-http://100.100.100.100:3255/SONY-BBC/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312173135_images_14.png" group-title="WIFI TV Only",NATGEO-HD
-http://100.100.100.100:3255/NATGEO-HD/index.m3u8
-#EXTINF:-1 tvg-logo="http://100.100.100.100/static/images/20260312161441_21fd6c17ca827011f43a6cfb987c1759.jpg" group-title="WIFI TV Only",Lotus-TV-HD
-http://100.100.100.100:3255/Lotus-TV-HD/index.m3u8
-#EXTINF:-1 tvg-logo="https://dl.dropbox.com/s/leielj83em5kg7h/somoy_news.png" group-title="FIFA 2026",SOMOY TV
+#EXTINF:-1 tvg-logo="https://dl.dropbox.com/s/leielj83em5kg7h/somoy_news.png" group-title="Bangla TV (BD)",SOMOY TV
 http://198.195.239.50:8095/somoyTv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://dl.dropbox.com/s/leielj83em5kg7h/somoy_news.png" group-title="FIFA 2026",SOMOY TV-[2]
+#EXTINF:-1 tvg-logo="https://dl.dropbox.com/s/leielj83em5kg7h/somoy_news.png" group-title="Bangla TV (BD)",SOMOY TV-[2]
 http://114.130.57.233:8080/Somoy-TV-3Mb/tracks-v1a1/mono.m3u8?token=SkQuhAXZxgBan1
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9f/DBC_News_logo.png" group-title="Cartoon Kids TV",DBC News
 https://owrcovcrpy.gpcdn.net/bpk-tv/1728/output/index.m3u8
@@ -1483,7 +1137,7 @@ https://d20xuwbyc4yoag.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d2
 https://amg00877-b4unew-amg00877c2-xiaomi-in-5489.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Ns62bY2/2021-04-22-10-24-01.png" group-title="Movies TV",Sci-fi
 https://nomawnoijl.gpcdn.net/akash/partyuniverse/playlist.m3u8
-#EXTINF:-1 tvg-logo="http://dds.oncast.me/img/logo/sp2.png" group-title="FIFA 2026",Live Sports-2 (FIFA World Cup)
+#EXTINF:-1 tvg-logo="http://dds.oncast.me/img/logo/sp2.png" group-title="Sports TV",Live Sports-2 (FIFA World Cup)
 http://198.195.239.50:8095/unt-s/video.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/2560px-HBO_logo.svg.png" group-title="Movies TV",HBO
 http://103.213.31.111/HBOHD/index.m3u8
@@ -1845,25 +1499,25 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/9b91e9007e754db39a8b32c6bfc5b24a/in
 https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/master.m3u8
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/tWgKmMIT4YwdmT0z5S1MN2bIvoFN8_RvIsAWZbLwQVIpq21RO-_Y4sDzVdpj9l6wWRRz8YeUSg=s72-c-k-c0x00ffffff-no-rj" group-title="News TV",NEWS | News Nation
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6cd2f649739a45ca9de1daf81cc7d0f2/index.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-Live-TV/main/Script/world_cup.png" group-title="FIFA 2026",Football World Cup
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-Live-TV/main/Script/world_cup.png" group-title="Sports TV",Football World Cup
 http://114.130.57.233:8080/BTV/video.m3u8?token=SkQuhAXZxgBan1
 #EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="English TV",France 24 English (720p)
 https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_2300.m3u8
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/07/Zee_Business_%282025%29.svg" group-title="News TV",NEWS | ZEE BUSINESS
 https://dwby15d04agvq.cloudfront.net/index_1.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-Live-TV/main/Script/world_cup.png" group-title="FIFA 2026",Football World Cup
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-Live-TV/main/Script/world_cup.png" group-title="Sports TV",Football World Cup
 http://198.195.239.50:8095/somoyTv/index.m3u8
 #EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="News TV",DW NEWS
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream02/streamPlaylist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-Live-TV/main/Script/world_cup.png" group-title="FIFA 2026",Football World Cup
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-Live-TV/main/Script/world_cup.png" group-title="Sports TV",Football World Cup
 http://198.195.239.50:8095/ptv/index.m3u8
 #EXTINF:-1 tvg-logo="https://otapp.store/uploads/tv_image/sm/s-tv-bangla.png" group-title="Indian TV",S TV Bangla
 https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channels.stream/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPCvTmUhiKDs4ehoVpFLh7xwdCNK2-N_gNFqnaOM4YRQ&s=10" group-title="Sports TV",Willow
 http://27.124.71.27/Willow_Extra/index.m3u8
-#EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="FIFA 2026",CNN (US)
+#EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="Bangla TV (BD)",CNN (US)
 https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-Live-TV/main/Script/world_cup.png" group-title="FIFA 2026",Football World Cup
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-Live-TV/main/Script/world_cup.png" group-title="Sports TV",Football World Cup
 http://180.94.28.28:8097/Fifa-2026/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Zee%20Bangla%20Cinema%20.png" group-title="Indian TV",Zee Bangla Cinema
 https://stream.ottplus.live/live/zee_bangla_cinema_abr/live/zee_bangla_cinema_720/chunks.m3u8
